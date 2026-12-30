@@ -82,6 +82,7 @@ def delete_student(student_id):
     db.session.delete(Student)
     db.session.commit()
     return redirect(url_for('home')) 
+print("hello world")
 
  
 if __name__ == "__main__":
