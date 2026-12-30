@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    student detailets
+{% endblock title %}
+
+{% block body %}
+<div class="container">
+       <div class="card">
+  <div class="card-header bg-dark text-white">
+    Featured
+  </div>
+  <div class="card-body">
+    <div class="row">
+        <div class="col-md-5 text-white">
+            <img src="{{ url_for('static', filename='upload/' + Student.photo) }}"
+                 class="img-fluid rounded"
+                 style="max-width: 55%;">
+         </div>
+        <div class="col-md-7">
+                <h3>{{Student.name}}</h3>
+                <p><strong>Roll No:</strong> {{ Student.roll_no }}</p>
+                <p><strong>Email:</strong> {{ Student.email }}</p>
+                <p><strong>Date of Birth:</strong> {{Student.dob }}</p>
+                <p><strong>Gender:</strong> {{ Student.gender }}</p>
+                <p><strong>Course:</strong> {{ Student.course }}</p>
+                <p><strong>Admission Date:</strong> {{ Student.admission_date }}</p>
+        </div>
+        <div>
+            <a href="/" type="button" class="btn mx1 btn-dark">Back</a>
+        </div>
+        
+
+    </div>
+   
+</div>
+{% endblock body %}
